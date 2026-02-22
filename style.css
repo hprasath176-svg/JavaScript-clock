@@ -1,0 +1,18 @@
+body{
+    background: linear-gradient(90deg, rgba(23, 35, 209, 1) 3%, rgba(43, 35, 35, 1) 15%, rgba(72, 74, 72, 1) 66%, rgba(179, 34, 227, 1) 100%);
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+}
+
+.container{
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+}
+.container .clock{
+    color: white;
+    font-size: 3rem;
+}
